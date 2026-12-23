@@ -1,0 +1,17 @@
+{
+  "name": "now-sn-ui",
+  "projectId": "a0c0a97550044decbb04fcd9cca6116d",
+  "basename": "now-sn-ui",
+  "srcDir": "src/lux",
+  "landing": "/home",
+  "createAnalyticsApp": true,
+  "development": {
+    "token": ""
+  },
+  "build": {
+    "exclude": [
+      "**/*.test.js",
+      "**/test/**"
+    ]
+  }
+}

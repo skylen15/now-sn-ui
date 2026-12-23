@@ -1,0 +1,15 @@
+{
+  "scope": "x_2364183_now_sn_u",
+  "scopeId": "a0c0a97550044decbb04fcd9cca6116d",
+  "name": "now-sn-ui",
+  "metadataDir": "src/plugin-xmls",
+  "appOutputDir": "dist-metadata/app",
+  "packageSourceCodeOnInstance": true,
+  "staticContent": {
+    "assets": {
+      "./public/**": {
+        "publicPath": "[$config.aiux.basename]/public"
+      }
+    }
+  }
+}
